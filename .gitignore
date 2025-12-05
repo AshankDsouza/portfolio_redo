@@ -1,0 +1,27 @@
+# Dependencies
+node_modules/
+.DS_Store
+
+# Environment variables
+.env
+.env.local
+
+# Build outputs
+dist/
+build/
+
+# IDE
+.vscode/
+.idea/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Resume file (optional - remove this line if you want to include it)
+AshankResume.txt
